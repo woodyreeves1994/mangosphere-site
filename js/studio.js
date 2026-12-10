@@ -66,7 +66,7 @@
     // Poke it.
     const lines = [
       'Hello!', "I'm a planet. And a fruit.", 'Go play SCRAPHEAD!', 'Ripe and ready.', 'Hehe, that tickles.',
-      'Please do not eat me.', 'Juicy games inside!', 'Boing!', 'Wishlist SCRAPHEAD, pretty please?',
+      'Please do not eat me.', 'Juicy games inside!', 'Boing!', 'Go play SCRAPHEAD, pretty please?',
     ];
     let line = 0, hideTimer;
     const smile = 'M45 60 Q51 66 57 59';

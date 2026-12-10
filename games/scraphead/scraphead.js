@@ -1,7 +1,7 @@
 (() => {
   'use strict';
 
-  // SCRAPHEAD's Steam store page (wishlist buttons open it in a new tab).
+  // SCRAPHEAD's Steam store page (Steam buttons open it in a new tab).
   const STEAM_URL = 'https://store.steampowered.com/app/5626170/SCRAPHEAD/';
 
   document.documentElement.classList.add('js');
