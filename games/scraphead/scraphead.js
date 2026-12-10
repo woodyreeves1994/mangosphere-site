@@ -1,9 +1,8 @@
 (() => {
   'use strict';
 
-  // Paste the Steam store link here when the page goes live, e.g.
-  // 'https://store.steampowered.com/app/1234560/SCRAPHEAD/'
-  const STEAM_URL = '';
+  // SCRAPHEAD's Steam store page (wishlist buttons open it in a new tab).
+  const STEAM_URL = 'https://store.steampowered.com/app/5626170/SCRAPHEAD/';
 
   document.documentElement.classList.add('js');
   const $ = (s, root = document) => root.querySelector(s);
