@@ -246,6 +246,28 @@ h2 { font-size: clamp(2.4rem, 5vw, 3.8rem); }
 .v-sky { background: #d2ecff; } .v-sky .v-icon { color: #2a86cf; }
 .value:nth-child(3) { grid-column: 1 / -1; }
 
+/* ---------- Let's plays ---------- */
+.lets-plays { padding: 90px 0 20px; }
+.lp-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 360px), 1fr)); gap: 28px; }
+.lp-grid:has(> .lp-card:only-child) { grid-template-columns: minmax(0, 820px); }
+.lp-card {
+  background: var(--paper); border: 4px solid var(--ink); border-radius: var(--radius);
+  box-shadow: var(--shadow); overflow: hidden;
+}
+.lp-player { position: relative; display: block; aspect-ratio: 16 / 9; background: var(--ink); border-bottom: 4px solid var(--ink); }
+.lp-player img, .lp-player iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; object-fit: cover; display: block; }
+.lp-play {
+  position: absolute; left: 50%; top: 50%; translate: -50% -50%;
+  width: 84px; height: 84px; display: grid; place-items: center;
+  background: var(--mango); border: 4px solid var(--ink); border-radius: 50%; box-shadow: 4px 4px 0 var(--ink);
+  transition: transform .2s cubic-bezier(.3, 1.6, .5, 1);
+}
+.lp-play svg { width: 38px; height: 38px; fill: var(--ink); margin-left: 5px; }
+.lp-player:hover .lp-play, .lp-player:focus-visible .lp-play { transform: scale(1.1) rotate(-6deg); }
+.lp-info { padding: 18px 22px 22px; }
+.lp-info h3 { font-size: 1.3rem; line-height: 1.2; }
+.lp-channel { display: inline-block; margin-top: 8px; color: var(--ink-soft); font-weight: 700; text-decoration-color: var(--mango); text-decoration-thickness: 3px; text-underline-offset: 3px; }
+
 /* ---------- Contact ---------- */
 .contact-card {
   position: relative; overflow: hidden; text-align: center;

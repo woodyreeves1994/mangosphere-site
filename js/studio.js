@@ -88,6 +88,23 @@
     setTimeout(() => say('Hello!'), 900);
   }
 
+  /* ---------- Let's plays: load the YouTube player only when clicked ---------- */
+  $$('.lp-player[data-video]').forEach(link => {
+    link.addEventListener('click', e => {
+      e.preventDefault();
+      const frame = document.createElement('iframe');
+      frame.src = `https://www.youtube-nocookie.com/embed/${link.dataset.video}?autoplay=1&rel=0`;
+      frame.title = link.getAttribute('aria-label').replace(/^Play: /, '');
+      frame.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';
+      frame.allowFullscreen = true;
+      frame.referrerPolicy = 'strict-origin-when-cross-origin';
+      const box = document.createElement('div');
+      box.className = 'lp-player';
+      box.append(frame);
+      link.replaceWith(box);
+    });
+  });
+
   /* ---------- Featured game card tilt ---------- */
   const feature = $('#scraphead-card');
   if (feature && !reduceMotion && matchMedia('(hover: hover)').matches) {
